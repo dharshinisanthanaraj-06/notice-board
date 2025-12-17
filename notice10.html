@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Notice Board</title>
+</head>
+<body bgcolor="#f2f7ff">
+
+    <center>
+        <div style="padding:20px; background:#003d99; color:white; width:70%; border-radius:8px;">
+            <h1>📢 ONLINE NOTICE BOARD</h1>
+            <p style="font-size:18px;">Create and publish new notices easily</p>
+        </div>
+    </center>
+
+    <br><br>
+
+    <form>
+
+        <div style="width:60%; background:white; margin:auto; padding:30px;
+                    border-left:8px solid #003d99; border-radius:8px;">
+
+            <h2 style="color:#003d99; margin-top:0;">➤ Add New Notice</h2>
+
+            <p>
+                <b>Notice Title</b><br>
+                <input type="text" size="50" required
+                       style="padding:10px; width:95%; border:2px solid #99b3ff; border-radius:5px;">
+            </p>
+
+            <p>
+                <b>Date</b><br>
+                <input type="date" required
+                       style="padding:10px; width:50%; border:2px solid #99b3ff; border-radius:5px;">
+            </p>
+
+            <p>
+                <b>Category</b><br>
+                <select style="padding:10px; border:2px solid #99b3ff; border-radius:5px;">
+                    <option>General</option>
+                    <option>Examination</option>
+                    <option>Holiday</option>
+                    <option>Events</option>
+                    <option>Sports</option>
+                </select>
+            </p>
+
+            <p>
+                <b>Description</b><br>
+                <textarea rows="6" cols="53" required
+                          style="padding:10px; border:2px solid #99b3ff; border-radius:5px;"></textarea>
+            </p>
+
+            <center>
+                <input type="submit" value="Publish Notice"
+                       style="padding:10px 20px; background:#003d99; color:white; border:0; border-radius:5px;">
+                &nbsp;&nbsp;
+                <input type="reset" value="Clear"
+                       style="padding:10px 20px; background:#666; color:white; border:0; border-radius:5px;">
+            </center>
+
+        </div>
+
+    </form>
+
+</body>
+</html>
